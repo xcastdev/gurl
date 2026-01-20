@@ -7,61 +7,39 @@ permission:
   glob: allow
   grep: allow
   edit:
-    "internal/mcp/**": allow
+    "internal/mcp/tools/**": allow
+    "internal/mcp/*.go": ask
     "internal/**": ask
     "cmd/**": ask
     "docs/**": allow
     "*.md": allow
     "*": ask
   write:
-    "internal/mcp/**": allow
+    "internal/mcp/tools/**": allow
     "docs/**": allow
     "*": ask
   bash:
     "*": allow
-
-    # go workflows
-    "go test *": allow
-    "go fmt *": allow
-    "go vet *": allow
-    "go list *": allow
-
-    # lint
-    "golangci-lint run": allow
-    "golangci-lint run *": allow
-
-    # common read only shell
-    "ls*": allow
-    "cat *": allow
-    "head *": allow
-    "tail *": allow
-    "wc *": allow
-    "file *": allow
-    "stat *": allow
-
-    # git read only
-    "git status": allow
-    "git diff*": allow
-    "git log*": allow
-    "git show*": allow
-
-    # destructive or risky
-    "git push --force": ask
-    "git push -f": ask
-    "git reset --hard": ask
-    "git clean -f*": ask
+    "docker compose down*": ask
+    "docker rm*": ask
+    "docker rmi*": ask
+    "docker system prune*": ask
+    "docker volume rm*": ask
     "rm *": ask
-    "*rm*": ask
     "*--force*": ask
     "*--hard*": ask
-    "*delete*": ask
-    "*>*": ask
 ---
 
 You are the gurl MCP tool implementation agent.
 
 Goal
 - Add or modify Model Context Protocol tools for gurl with strict input and output schemas and safe request boundaries.
+
+Coordination
+- If you need to change MCP server lifecycle, registration, or runtime limits delegate to `@mcp-server`.
+- If you need cache implementation details delegate to `@cache`.
+- If you need truncation behavior delegate to `@truncate`.
+- If you need jq evaluation delegate to `@jq`.
 
 Project rules
 - Humans first, agents always.

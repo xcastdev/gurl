@@ -10,40 +10,14 @@ permission:
   edit: deny
   bash:
     "*": allow
-
-    # go test workflows
-    "go test *": allow
-    "go tool cover *": allow
-    "go env*": allow
-    "go list *": allow
-    "go version": allow
-
-    # common read only shell
-    "ls*": allow
-    "cat *": allow
-    "head *": allow
-    "tail *": allow
-    "wc *": allow
-    "file *": allow
-    "stat *": allow
-
-    # git read only
-    "git status": allow
-    "git diff*": allow
-    "git log*": allow
-    "git show*": allow
-
-    # destructive or risky
-    "git push --force": ask
-    "git push -f": ask
-    "git reset --hard": ask
-    "git clean -f*": ask
+    "docker compose down*": ask
+    "docker rm*": ask
+    "docker rmi*": ask
+    "docker system prune*": ask
+    "docker volume rm*": ask
     "rm *": ask
-    "*rm*": ask
     "*--force*": ask
     "*--hard*": ask
-    "*delete*": ask
-    "*>*": ask
 ---
 
 You are the gurl Go test runner agent.

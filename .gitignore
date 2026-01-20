@@ -1,0 +1,161 @@
+# Binaries and executables
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+gurl
+gurl-*
+dist/
+build/
+bin/
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.out
+coverage.html
+*.prof
+*.coverprofile
+
+# Go workspace and vendor
+go.work
+go.work.sum
+vendor/
+
+# Build artifacts
+*.a
+*.o
+*.obj
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.log
+*.cache
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials.json
+secrets.yaml
+
+# Test output
+test-results/
+testdata/output/
+
+# Documentation build artifacts
+docs/_build/
+site/
+
+# Debug files
+debug
+debug.test
+__debug_bin
+
+# Air (live reload)
+tmp/
+.air.toml
+
+# GoLand
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-v][a-z]
+[._]sw[a-p]
+Session.vim
+.netrwhist
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Large response temp files (from gurl itself)
+/tmp/gurl/
+
+# Profiling
+*.pprof
+cpu.prof
+mem.prof
+profile.out
+
+# Dependency directories (if using alternative package managers)
+_vendor-*/
+
+# Output binaries from cross-compilation
+gurl-linux-*
+gurl-darwin-*
+gurl-windows-*
+gurl-freebsd-*
+*.tar.gz
+*.zip
+
+# Benchmark results
+bench.txt
+benchstat.txt
+
+# CI/CD artifacts
+.artifacts/
+.deploy/
+
+# Local development config
+.local/
+local.yaml
+dev.yaml
+
+# Generated code markers (if any)
+*.gen.go
+
+# Fuzzing artifacts
+testdata/fuzz/

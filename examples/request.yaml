@@ -1,0 +1,28 @@
+# Example request definition for gurl
+# Use with: gurl run request.yaml
+
+method: POST
+url: https://api.example.com/items
+headers:
+  Authorization: Bearer ${TOKEN}
+  Content-Type: application/json
+  X-Custom-Header: custom-value
+query:
+  page: "1"
+  limit: "10"
+body:
+  name: example
+  description: "This is a test request"
+  tags:
+    - test
+    - demo
+  metadata:
+    created_by: gurl
+    version: 1.0
+options:
+  timeout: 10s
+  retry: 3
+  follow_redirects: true
+  max_size: 100000
+  extract: .data
+  save_to: /tmp/response.json
