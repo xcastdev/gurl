@@ -6,8 +6,8 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/opencode-mit/gurl/internal/config"
 	"github.com/spf13/cobra"
+	"github.com/xcastdev/gurl/internal/config"
 )
 
 // NewRunCommand creates the run command for executing requests from YAML files

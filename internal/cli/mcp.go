@@ -8,8 +8,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/opencode-mit/gurl/internal/mcp"
 	"github.com/spf13/cobra"
+	"github.com/xcastdev/gurl/internal/mcp"
 )
 
 // MCPServeFlags holds configuration flags for the MCP serve command

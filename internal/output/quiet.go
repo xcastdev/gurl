@@ -3,7 +3,7 @@ package output
 import (
 	"fmt"
 
-	"github.com/opencode-mit/gurl/internal/http"
+	"github.com/xcastdev/gurl/internal/http"
 )
 
 // QuietFormatter suppresses all output except errors

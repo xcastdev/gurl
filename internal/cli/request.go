@@ -6,11 +6,11 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/opencode-mit/gurl/internal/http"
-	"github.com/opencode-mit/gurl/internal/jq"
-	"github.com/opencode-mit/gurl/internal/output"
-	"github.com/opencode-mit/gurl/internal/truncate"
 	"github.com/spf13/cobra"
+	"github.com/xcastdev/gurl/internal/http"
+	"github.com/xcastdev/gurl/internal/jq"
+	"github.com/xcastdev/gurl/internal/output"
+	"github.com/xcastdev/gurl/internal/truncate"
 )
 
 // ExecuteRequest performs an HTTP request and handles output

@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/opencode-mit/gurl/internal/http"
+	"github.com/xcastdev/gurl/internal/http"
 )
 
 // RawFormatter outputs only the response body with no JSON wrapper

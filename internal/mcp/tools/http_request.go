@@ -7,10 +7,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/opencode-mit/gurl/internal/cache"
-	"github.com/opencode-mit/gurl/internal/http"
-	"github.com/opencode-mit/gurl/internal/jq"
-	"github.com/opencode-mit/gurl/internal/truncate"
+	"github.com/xcastdev/gurl/internal/cache"
+	"github.com/xcastdev/gurl/internal/http"
+	"github.com/xcastdev/gurl/internal/jq"
+	"github.com/xcastdev/gurl/internal/truncate"
 )
 
 // HTTPRequestHandler handles the http.request tool

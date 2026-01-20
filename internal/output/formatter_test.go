@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/opencode-mit/gurl/internal/http"
+	"github.com/xcastdev/gurl/internal/http"
 )
 
 // TestNewFormatter tests formatter factory

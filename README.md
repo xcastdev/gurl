@@ -75,13 +75,13 @@ Think: curl + httpx + MCP + safety boundaries, without the chaos.
 ### From source
 
 ```sh
-go install github.com/opencode-mit/gurl/cmd/gurl@latest
+go install github.com/xcastdev/gurl/cmd/gurl@latest
 ```
 
 ### Build locally
 
 ```sh
-git clone https://github.com/opencode-mit/gurl
+git clone https://github.com/xcastdev/gurl
 cd gurl
 make build
 ```

@@ -198,8 +198,8 @@ import (
     "github.com/spf13/cobra"
     "gopkg.in/yaml.v3"
 
-    "github.com/opencode-mit/gurl/internal/config"
-    "github.com/opencode-mit/gurl/internal/output"
+    "github.com/xcastdev/gurl/internal/config"
+    "github.com/xcastdev/gurl/internal/output"
 )
 ```
 

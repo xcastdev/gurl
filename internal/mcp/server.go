@@ -12,9 +12,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/opencode-mit/gurl/internal/cache"
-	"github.com/opencode-mit/gurl/internal/http"
-	"github.com/opencode-mit/gurl/internal/mcp/tools"
+	"github.com/xcastdev/gurl/internal/cache"
+	"github.com/xcastdev/gurl/internal/http"
+	"github.com/xcastdev/gurl/internal/mcp/tools"
 )
 
 // ServerConfig holds configuration for the MCP server.

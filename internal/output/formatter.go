@@ -20,7 +20,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/opencode-mit/gurl/internal/http"
+	"github.com/xcastdev/gurl/internal/http"
 )
 
 // Formatter defines the interface for formatting HTTP responses

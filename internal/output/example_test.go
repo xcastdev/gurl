@@ -3,8 +3,8 @@ package output_test
 import (
 	"os"
 
-	"github.com/opencode-mit/gurl/internal/http"
-	"github.com/opencode-mit/gurl/internal/output"
+	"github.com/xcastdev/gurl/internal/http"
+	"github.com/xcastdev/gurl/internal/output"
 )
 
 // ExampleWrite_json demonstrates JSON output formatting

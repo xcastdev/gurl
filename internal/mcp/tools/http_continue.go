@@ -7,8 +7,8 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/opencode-mit/gurl/internal/cache"
-	"github.com/opencode-mit/gurl/internal/jq"
+	"github.com/xcastdev/gurl/internal/cache"
+	"github.com/xcastdev/gurl/internal/jq"
 )
 
 // HTTPContinueHandler handles the http.continue tool

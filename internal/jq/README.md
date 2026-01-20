@@ -29,7 +29,7 @@ Applies a jq expression to JSON data and returns the result.
 ## Examples
 
 ```go
-import "github.com/opencode-mit/gurl/internal/jq"
+import "github.com/xcastdev/gurl/internal/jq"
 
 // Extract single field
 data := []byte(`{"name": "gurl", "version": "1.0"}`)

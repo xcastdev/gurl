@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/opencode-mit/gurl/internal/cache"
-	"github.com/opencode-mit/gurl/internal/http"
+	"github.com/xcastdev/gurl/internal/cache"
+	"github.com/xcastdev/gurl/internal/http"
 )
 
 func TestRegistry_GetDefinitions(t *testing.T) {
