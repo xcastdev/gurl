@@ -94,6 +94,141 @@ make build-all  # Builds for Linux, macOS, and Windows (amd64/arm64)
 
 ---
 
+## MCP Server Installation
+
+To use gurl as an MCP server with AI coding assistants, you need to configure your tool to connect to gurl's MCP server.
+
+### Prerequisites
+
+First, install gurl using one of the methods above. Ensure the `gurl` binary is in your `$PATH` or note its full path.
+
+### Claude Desktop (Claude Code)
+
+Add gurl to your Claude Desktop configuration file:
+
+**macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
+**Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
+
+```json
+{
+  "mcpServers": {
+    "gurl": {
+      "command": "gurl",
+      "args": ["mcp", "serve"]
+    }
+  }
+}
+```
+
+If `gurl` is not in your PATH, use the full path:
+
+```json
+{
+  "mcpServers": {
+    "gurl": {
+      "command": "/full/path/to/gurl",
+      "args": ["mcp", "serve"]
+    }
+  }
+}
+```
+
+Restart Claude Desktop. You should see `http.request` and `http.continue` tools available.
+
+### OpenCode
+
+Add gurl to your OpenCode configuration file:
+
+**Config location**: `~/.opencode/opencode.jsonc`
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "gurl": {
+      "type": "local",
+      "command": ["gurl", "mcp", "serve"],
+      "enabled": true
+    }
+  }
+}
+```
+
+If `gurl` is not in your PATH, use the full path:
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "gurl": {
+      "type": "local",
+      "command": ["/full/path/to/gurl", "mcp", "serve"],
+      "enabled": true
+    }
+  }
+}
+```
+
+Restart OpenCode or reload the MCP servers. The HTTP tools will appear as `gurl_http.request` and `gurl_http.continue` in the available tools list.
+
+### VS Code (Continue extension)
+
+If using the [Continue](https://continue.dev/) extension for VS Code:
+
+**Config location**: `~/.continue/config.json` (or workspace `.continue/config.json`)
+
+```json
+{
+  "mcpServers": [
+    {
+      "name": "gurl",
+      "command": "gurl",
+      "args": ["mcp", "serve"]
+    }
+  ]
+}
+```
+
+Reload VS Code or restart the Continue extension.
+
+### Verify Installation
+
+Once configured, you can verify gurl is working by asking your AI assistant:
+
+```
+Can you make an HTTP request to https://httpbin.org/get using the http.request tool?
+```
+
+The assistant should use the `http.request` tool and return structured response data.
+
+### Custom Configuration
+
+You can pass additional flags to the MCP server:
+
+```json
+{
+  "mcpServers": {
+    "gurl": {
+      "command": "gurl",
+      "args": [
+        "mcp", 
+        "serve",
+        "--idle-timeout", "60m",
+        "--max-cache-size", "200MB"
+      ]
+    }
+  }
+}
+```
+
+**Available MCP flags:**
+- `--idle-timeout` - Auto-shutdown after inactivity (default: 30m)
+- `--max-cache-size` - Max cache memory (default: 100MB)
+- `--max-cache-entries` - Max cached responses (default: 100)
+- `--cache-ttl` - Response cache lifetime (default: 5m)
+
+---
+
 ## Basic Usage
 
 ### Simple GET
